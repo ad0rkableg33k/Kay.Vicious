@@ -21,9 +21,13 @@ nav img{height:clamp(30px,3.8vw,74px)}
 .alts{border-block:2px solid #6b1fa8}.alts img{width:clamp(200px,30vw,520px)}
 footer img{width:min(1100px,94vw)}
 @media(max-width:800px){.hero{grid-template-columns:1fr 1fr}.logo{grid-column:1/-1;order:-1}}
+
+.bgv{position:fixed;inset:0;z-index:-1;display:flex;pointer-events:none}.bgv video{flex:1;min-width:0;height:100%;object-fit:cover}.bgv video:nth-child(2){transform:scaleX(-1)}
+@media(max-aspect-ratio:1/1){.bgv video+video{display:none}}
 </style>
 </head>
 <body>
+<div class="bgv" aria-hidden="true"><video src="images/background.mp4" autoplay muted loop playsinline></video><video src="images/background.mp4" autoplay muted loop playsinline></video><video src="images/background.mp4" autoplay muted loop playsinline></video></div>
 <nav><img class="" src="images/mk/crown.png" alt=""><a href="mockup.html" class="home"><img class="" src="images/mk/home.png" alt="Home"></a><a href="mk-music.html" class="music"><img class="" src="images/mk/music.png" alt="Music"></a><a href="mk-videos.html" class="videos"><img class="" src="images/mk/videos.png" alt="Videos"></a><a href="mockup.html" class="brand"><img class="" src="images/mk/brand.png" alt="Kay Vicious"></a><a href="mk-studio.html" class="production"><img class="" src="images/mk/production.png" alt="Production"></a><a href="mk-about.html" class="about"><img class="" src="images/mk/about.png" alt="About"></a><a href="mk-contact.html" class="contact"><img class="" src="images/mk/contact.png" alt="Contact"></a><img class="" src="images/mk/n666.png" alt="666"></nav>
 <main>
 <div class="hero"><div class="side"><img class="" src="images/mk/girl.png" alt="Goth woman artwork"><img class="txt" src="images/mk/real.png" alt="Real music. No rules. Just vicious."></div><img class="logo" src="images/mk/logo.png" alt="Kay Vicious, Viciouswave"><div class="side"><img class="txt" src="images/mk/smoke.png" alt="Smoke. Fuck. Create."><img class="" src="images/mk/man.png" alt="Kay Vicious artwork"><img class="skull" src="images/mk/skull.png" alt="Purple skull, 666"></div></div>

@@ -10,3 +10,6 @@ section{background:rgba(5,0,10,.8);border:2px solid #6b1fa8;box-shadow:0 0 30px 
 .btn{text-shadow:none}
 footer.mk{border-top:2px solid #6b1fa8;padding:14px;background:rgba(5,0,10,.85)}
 footer.mk img{width:min(1100px,94vw);margin:0 auto;display:block}
+
+.bgv{position:fixed;inset:0;z-index:-1;display:flex;pointer-events:none}.bgv video{flex:1;min-width:0;height:100%;object-fit:cover}.bgv video:nth-child(2){transform:scaleX(-1)}
+@media(max-aspect-ratio:1/1){.bgv video+video{display:none}}
