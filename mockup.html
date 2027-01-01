@@ -6,14 +6,30 @@
 <meta name="robots" content="noindex">
 <title>Kay Vicious mockup</title>
 <style>
-body{margin:0;background:#05000a;min-height:100vh;display:grid;place-items:center}
-.stage{position:relative;width:100%}
-img{display:block;width:100%;height:auto}
-a{position:absolute}
-a:hover,a:focus-visible{background:rgba(160,60,255,.25);box-shadow:0 0 18px #a63cff;outline:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05000a url(images/mk/bg.jpg) center top/cover}
+img{display:block;max-width:100%}
+a{transition:filter .2s}a:hover,a:focus-visible{filter:brightness(1.4) drop-shadow(0 0 10px #a63cff)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1vw;padding:10px;border-bottom:2px solid #6b1fa8;background:rgba(5,0,10,.85)}
+nav img{height:clamp(30px,3.8vw,74px)}
+.hero{display:grid;grid-template-columns:1.15fr 1.7fr 1.15fr;align-items:center;gap:1vw;padding:1vw}
+.side{display:flex;flex-direction:column;align-items:center;gap:1vw}
+.side img{width:100%}.side .txt{width:62%}.side .skull{width:32%;margin-top:-14%;align-self:flex-end}
+.logo{width:100%;transform:scale(1.12)}
+.btns,.alts,footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.2vw;padding:14px}
+.btns img{height:clamp(38px,4vw,76px)}
+.alts{border-block:2px solid #6b1fa8}.alts img{width:clamp(200px,30vw,520px)}
+footer img{width:min(1100px,94vw)}
+@media(max-width:800px){.hero{grid-template-columns:1fr 1fr}.logo{grid-column:1/-1;order:-1}}
 </style>
 </head>
 <body>
-<main class="stage"><img src="images/mockup.jpg" alt="Kay Vicious purple homepage mockup"><a href="index.html" aria-label="Home" style="left:10.65%;top:0.00%;width:9.69%;height:8.08%"></a><a href="music.html" aria-label="Music" style="left:20.45%;top:0.00%;width:9.75%;height:8.08%"></a><a href="videos.html" aria-label="Videos" style="left:30.32%;top:0.00%;width:9.75%;height:8.08%"></a><a href="index.html" aria-label="Kay Vicious home" style="left:41.57%;top:0.00%;width:16.75%;height:8.08%"></a><a href="contact.html" aria-label="Production" style="left:60.29%;top:0.00%;width:9.99%;height:8.08%"></a><a href="about.html" aria-label="About" style="left:70.39%;top:0.00%;width:9.75%;height:8.08%"></a><a href="contact.html" aria-label="Contact" style="left:80.26%;top:0.00%;width:11.54%;height:8.08%"></a><a href="music.html" aria-label="Listen now" style="left:20.87%;top:60.15%;width:9.99%;height:4.99%"></a><a href="videos.html" aria-label="Watch videos" style="left:31.76%;top:60.15%;width:10.77%;height:4.99%"></a><a href="contact.html" aria-label="The studio" style="left:43.42%;top:60.15%;width:10.71%;height:4.99%"></a><a href="merch.html" aria-label="Merch" style="left:55.02%;top:60.15%;width:8.25%;height:4.99%"></a><a href="https://discord.gg/NxXQCxmtXW" aria-label="Join the movement" style="left:64.17%;top:60.15%;width:14.71%;height:4.99%"></a></main>
+<nav><img class="" src="images/mk/crown.png" alt=""><a href="index.html" class="home"><img class="" src="images/mk/home.png" alt="Home"></a><a href="music.html" class="music"><img class="" src="images/mk/music.png" alt="Music"></a><a href="videos.html" class="videos"><img class="" src="images/mk/videos.png" alt="Videos"></a><a href="index.html" class="brand"><img class="" src="images/mk/brand.png" alt="Kay Vicious"></a><a href="contact.html" class="production"><img class="" src="images/mk/production.png" alt="Production"></a><a href="about.html" class="about"><img class="" src="images/mk/about.png" alt="About"></a><a href="contact.html" class="contact"><img class="" src="images/mk/contact.png" alt="Contact"></a><img class="" src="images/mk/n666.png" alt="666"></nav>
+<main>
+<div class="hero"><div class="side"><img class="" src="images/mk/girl.png" alt="Goth woman artwork"><img class="txt" src="images/mk/real.png" alt="Real music. No rules. Just vicious."></div><img class="logo" src="images/mk/logo.png" alt="Kay Vicious, Viciouswave"><div class="side"><img class="txt" src="images/mk/smoke.png" alt="Smoke. Fuck. Create."><img class="" src="images/mk/man.png" alt="Kay Vicious artwork"><img class="skull" src="images/mk/skull.png" alt="Purple skull, 666"></div></div>
+<div class="btns"><a href="music.html" class="listen"><img class="" src="images/mk/listen.png" alt="Listen now"></a><a href="videos.html" class="watch"><img class="" src="images/mk/watch.png" alt="Watch videos"></a><a href="contact.html" class="studio"><img class="" src="images/mk/studio.png" alt="The studio"></a><a href="merch.html" class="merch"><img class="" src="images/mk/merch.png" alt="Merch"></a><a href="https://discord.gg/NxXQCxmtXW" class="join"><img class="" src="images/mk/join.png" alt="Join the movement"></a></div>
+<div class="alts"><img class="" src="images/mk/alt1.png" alt="Kay Vicious logo"><img class="" src="images/mk/alt2.png" alt="K Vicious logo"><img class="" src="images/mk/alt3.png" alt="Kay Vicious rose logo"></div>
+</main>
+<footer><img class="" src="images/mk/strip.png" alt="Artist, producer, recording artist, Viciouswave"></footer>
 </body>
 </html>
