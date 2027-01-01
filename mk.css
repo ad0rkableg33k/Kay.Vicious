@@ -1,0 +1,12 @@
+:root{--black:#05000a;--blood:#8a2be2;--glow:#a63cff}
+body{background:#05000a url(images/mk/bg.jpg) center top/cover fixed}
+h1,h2{font-family:'Permanent Marker',cursive;text-shadow:0 0 14px #8a2be2}
+nav.mk{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:1vw;padding:10px;border-bottom:2px solid #6b1fa8;background:rgba(5,0,10,.85)}
+nav.mk img{height:clamp(30px,3.8vw,74px)}
+nav.mk a:hover,nav.mk a.on{filter:brightness(1.4) drop-shadow(0 0 10px #a63cff)}
+.page-head{padding:30px 20px 0;background:none}
+.mark{width:min(520px,90vw);margin:0 auto 10px;display:block}
+section{background:rgba(5,0,10,.8);border:2px solid #6b1fa8;box-shadow:0 0 30px rgba(138,43,226,.5);margin:30px auto 50px;width:min(1000px,94%);max-width:none;padding:30px 20px}
+.btn{text-shadow:none}
+footer.mk{border-top:2px solid #6b1fa8;padding:14px;background:rgba(5,0,10,.85)}
+footer.mk img{width:min(1100px,94vw);margin:0 auto;display:block}
